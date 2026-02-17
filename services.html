@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Services: Model Training, RAG & LLMOps Solutions | Intelliquest Tech</title>
+  <meta name="description" content="Custom LLM fine-tuning, RAG implementation, vector search optimisation, model evaluation, and production AI deployment. Trusted AI services for enterprises.">
+  <meta name="keywords" content="AI model fine-tuning services, RAG implementation support, enterprise AI model deployment, AI model evaluation and benchmarking, vector databases, semantic search, LLMOps">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="AI Services | Intelliquest Tech Solutions">
+  <meta property="og:description" content="End-to-end AI model services: training, fine-tuning, evaluation, RAG systems, and production deployment.">
+  <link rel="canonical" href="https://intelliquesttech.com/services">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="logo-icon">IQ</span>
+        <span>Intelliquest <span class="brand-accent">Tech</span></span>
+      </a>
+      <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn btn-primary">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Engagement Models</h1>
+      <p>Flexible service packages designed to meet you where you are in your AI adoption journey. From rapid prototyping to full-scale deployment.</p>
+    </div>
+  </section>
+
+  <!-- Engagement Packages -->
+  <section class="engagement-section">
+    <div class="container">
+      <div class="engagement-grid">
+
+        <!-- Package 1: Rapid RAG MVP -->
+        <div class="engagement-card">
+          <div class="card-icon">&#9889;</div>
+          <span class="bg-icon">&#9889;</span>
+          <h3>Rapid RAG MVP</h3>
+          <p>Get a custom Q&amp;A system running on your data in 4 weeks. Ideal for validating AI use-cases quickly.</p>
+          <div class="includes-label">Includes</div>
+          <ul class="includes-list">
+            <li><span class="tick">&#10003;</span> Data ingestion pipeline setup</li>
+            <li><span class="tick">&#10003;</span> Vector database configuration</li>
+            <li><span class="tick">&#10003;</span> Basic RAG backend (LangChain/LlamaIndex)</li>
+            <li><span class="tick">&#10003;</span> Streamlit/Next.js frontend UI</li>
+            <li><span class="tick">&#10003;</span> Deployment to your cloud environment</li>
+          </ul>
+          <div class="best-for">
+            <strong>Best For</strong>
+            Startups &amp; SMEs validating AI use-cases
+          </div>
+        </div>
+
+        <!-- Package 2: Fine-Tune Accelerator -->
+        <div class="engagement-card">
+          <div class="card-icon">&#x2699;</div>
+          <span class="bg-icon">&#x2699;</span>
+          <h3>Fine-Tune Accelerator</h3>
+          <p>Custom LLM tailored to your domain language, terminology, and style. Production-ready in 6–8 weeks.</p>
+          <div class="includes-label">Includes</div>
+          <ul class="includes-list">
+            <li><span class="tick">&#10003;</span> Dataset cleaning &amp; formatting</li>
+            <li><span class="tick">&#10003;</span> Base model selection (Llama 3, Mistral)</li>
+            <li><span class="tick">&#10003;</span> LoRA/QLoRA fine-tuning run</li>
+            <li><span class="tick">&#10003;</span> Evaluation against benchmarks</li>
+            <li><span class="tick">&#10003;</span> HuggingFace/vLLM inference endpoint</li>
+          </ul>
+          <div class="best-for">
+            <strong>Best For</strong>
+            Enterprises needing domain-specific LLMs
+          </div>
+        </div>
+
+        <!-- Package 3: MLOps Production Suite -->
+        <div class="engagement-card">
+          <div class="card-icon">&#x1F6E1;</div>
+          <span class="bg-icon">&#x1F6E1;</span>
+          <h3>MLOps Production Suite</h3>
+          <p>End-to-end infrastructure for scaling AI reliably. Built for teams with live AI products.</p>
+          <div class="includes-label">Includes</div>
+          <ul class="includes-list">
+            <li><span class="tick">&#10003;</span> Automated training pipelines</li>
+            <li><span class="tick">&#10003;</span> Model registry &amp; versioning</li>
+            <li><span class="tick">&#10003;</span> Monitoring (LangSmith/Arize)</li>
+            <li><span class="tick">&#10003;</span> Scalable serving infrastructure (K8s)</li>
+            <li><span class="tick">&#10003;</span> Security &amp; compliance hardening</li>
+          </ul>
+          <div class="best-for">
+            <strong>Best For</strong>
+            Scale-ups with live AI products
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Services -->
+  <section class="detailed-services">
+    <div class="container">
+
+      <!-- Service A: Model Training & Fine-Tuning -->
+      <div class="service-detail">
+        <div>
+          <div class="service-detail-label">Service A</div>
+          <h3>Model Training &amp; Fine-Tuning</h3>
+          <p>We build custom training workflows that transform base models into domain experts. Whether you need a legal document analyser, a medical coding assistant, or a financial forecasting engine, our fine-tuning pipelines deliver measurable accuracy improvements.</p>
+          <p>Our approach combines expert domain-specific optimisation with rigorous evaluation to ensure your models perform reliably at scale. We work with leading open-source architectures including Llama, Mistral, and Qwen families.</p>
+          <div class="keyword-tags">
+            <span>LLM Fine-tuning</span>
+            <span>LoRA / QLoRA</span>
+            <span>Transfer Learning</span>
+            <span>Domain Adaptation</span>
+            <span>Custom Datasets</span>
+          </div>
+        </div>
+        <div class="detail-features">
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F4CA;</div>
+            <div>
+              <h4>Custom Training Workflows</h4>
+              <p>End-to-end pipeline design from data curation through hyperparameter optimisation to final model validation.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F3AF;</div>
+            <div>
+              <h4>Domain-Specific Optimisation</h4>
+              <p>Expert-curated training strategies for legal, healthcare, finance, and technical domains with measurable benchmarks.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F4C8;</div>
+            <div>
+              <h4>Use Cases &amp; Benefits</h4>
+              <p>Automated document processing, intelligent chatbots, content generation, and code synthesis tailored to your business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service B: Model Evaluation -->
+      <div class="service-detail">
+        <div>
+          <div class="service-detail-label">Service B</div>
+          <h3>Model Evaluation &amp; Evals</h3>
+          <p>Rigorous evaluation is the difference between a demo and a production system. Our automated evaluation pipelines measure what matters — accuracy, latency, toxicity, hallucination rates, and domain-specific metrics that align with your business KPIs.</p>
+          <p>We build custom evals frameworks that run continuously, catching regressions before they reach users. Our benchmark reporting gives you clear visibility into model performance over time.</p>
+          <div class="keyword-tags">
+            <span>Automated Evals</span>
+            <span>Benchmark Analysis</span>
+            <span>LLM Evaluation</span>
+            <span>Performance Metrics</span>
+            <span>Regression Testing</span>
+          </div>
+        </div>
+        <div class="detail-features">
+          <div class="detail-feature">
+            <div class="feat-icon">&#x2699;</div>
+            <div>
+              <h4>Automated Evaluation Pipelines</h4>
+              <p>CI/CD-integrated evals that test every model iteration against your custom benchmark suite before deployment.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F4CB;</div>
+            <div>
+              <h4>Evals Benchmark Reporting</h4>
+              <p>Comprehensive dashboards showing model benchmark analysis across accuracy, speed, cost, and safety dimensions.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F50D;</div>
+            <div>
+              <h4>Performance Insights</h4>
+              <p>Actionable recommendations for improving model quality, reducing hallucinations, and optimising inference costs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service C: RAG Implementation -->
+      <div class="service-detail">
+        <div>
+          <div class="service-detail-label">Service C</div>
+          <h3>RAG Implementation &amp; Vector Search</h3>
+          <p>Retrieval-Augmented Generation transforms your proprietary data into a competitive advantage. We design and build knowledge pipelines that connect your LLMs to your documents, databases, and knowledge bases with sub-second latency.</p>
+          <p>From document ingestion and chunking strategies to embedding-based retrieval and hybrid search, we optimise every stage of the RAG pipeline for precision and speed.</p>
+          <div class="keyword-tags">
+            <span>Vector Databases</span>
+            <span>Semantic Search</span>
+            <span>Knowledge Graphs</span>
+            <span>Embedding Models</span>
+            <span>Hybrid Search</span>
+            <span>GraphRAG</span>
+          </div>
+        </div>
+        <div class="detail-features">
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F5C4;</div>
+            <div>
+              <h4>Knowledge Pipelines</h4>
+              <p>Automated ingestion from PDFs, databases, APIs, and wikis into optimised vector stores (Pinecone, Weaviate, Qdrant).</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F4E5;</div>
+            <div>
+              <h4>Document Ingestion &amp; Indexing</h4>
+              <p>Smart chunking, metadata extraction, and multi-modal indexing for documents, images, and structured data.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x26A1;</div>
+            <div>
+              <h4>Latency &amp; Precision Optimisation</h4>
+              <p>Fine-tuned retrieval strategies, re-ranking models, and caching layers for sub-40ms response times at 99.8% relevance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service D: AI Deployment -->
+      <div class="service-detail">
+        <div>
+          <div class="service-detail-label">Service D</div>
+          <h3>AI Deployment &amp; Integration</h3>
+          <p>Moving from prototype to production is where most AI projects fail. We specialise in building the infrastructure that makes AI reliable at scale — from API orchestration and scalable inference to monitoring, security, and compliance.</p>
+          <p>Our deployment practice ensures your models run efficiently, cost-effectively, and securely in any cloud environment.</p>
+          <div class="keyword-tags">
+            <span>API Orchestration</span>
+            <span>Scalable Inference</span>
+            <span>MLOps</span>
+            <span>LLMOps</span>
+            <span>Model Monitoring</span>
+            <span>Kubernetes</span>
+          </div>
+        </div>
+        <div class="detail-features">
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F310;</div>
+            <div>
+              <h4>Production-Grade APIs &amp; Infra</h4>
+              <p>RESTful and streaming APIs with load balancing, auto-scaling, and 99.99% uptime SLAs on AWS, GCP, or Azure.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F4BB;</div>
+            <div>
+              <h4>Monitoring &amp; Maintenance</h4>
+              <p>Real-time observability with LangSmith, Arize, or custom dashboards. Drift detection and automated retraining triggers.</p>
+            </div>
+          </div>
+          <div class="detail-feature">
+            <div class="feat-icon">&#x1F512;</div>
+            <div>
+              <h4>Security &amp; Compliance</h4>
+              <p>SOC 2 aligned practices, data encryption at rest and in transit, PII detection, and AI guardrails for responsible deployment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Let's Build Something Remarkable</h2>
+      <p>Tell us about your AI challenge and we'll design the right engagement model for your team.</p>
+      <a href="mailto:intelliquest.tech@gmail.com" class="btn btn-light">Start a Conversation</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-brand">
+            <span class="logo-icon">IQ</span>
+            <span>Intelliquest</span>
+          </a>
+          <p>Precision AI engineering for the enterprise. We build, fine-tune, and deploy production-ready machine learning systems that drive real business value.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">X</a>
+            <a href="#" aria-label="GitHub">GH</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="services.html">Model Fine-Tuning</a>
+          <a href="services.html">RAG Implementation</a>
+          <a href="services.html">MLOps &amp; Deployment</a>
+          <a href="services.html">Model Evaluation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Our Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Intelliquest Tech Solutions. All rights reserved.</span>
+        <a href="mailto:intelliquest.tech@gmail.com">&#9993; intelliquest.tech@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
