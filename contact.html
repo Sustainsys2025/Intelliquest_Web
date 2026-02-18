@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="Logo_intelliquest..png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,7 +22,7 @@
   <nav class="navbar">
     <div class="container">
       <a href="index.html" class="navbar-brand">
-        <span class="logo-icon">IQ</span>
+        <img src="Logo_intelliquest..png" alt="Intelliquest Logo" class="logo-icon">
         <span>Intelliquest <span class="brand-accent">Tech</span></span>
       </a>
       <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle menu">
@@ -44,7 +45,7 @@
         <!-- Left: Info -->
         <div class="contact-info">
           <h1>Get in Touch</h1>
-          <p>Ready to transform your business with AI? Fill out the form or reach us directly. We typically respond within 24 hours.</p>
+          <p>Ready to deploy compliant AI in your healthcare or financial organisation? Whether you're exploring AI for clinical diagnostics, fraud detection, regulatory compliance, or enterprise-scale MLOps — we'd love to hear about your challenge. Fill out the form or reach us directly. We typically respond within 24 hours with an initial assessment.</p>
 
           <div class="contact-detail">
             <div class="detail-icon">&#9993;</div>
@@ -89,10 +90,10 @@
             <label for="interest">Area of Interest</label>
             <select id="interest" name="interest">
               <option value="general">General Enquiry</option>
-              <option value="fine-tuning">Model Fine-Tuning</option>
-              <option value="rag">RAG Implementation</option>
-              <option value="evaluation">Model Evaluation & Evals</option>
-              <option value="deployment">AI Deployment & MLOps</option>
+              <option value="healthcare-ai">Healthcare AI</option>
+              <option value="financial-ai">Financial AI</option>
+              <option value="compliance">Regulatory Compliance</option>
+              <option value="clinical-nlp">Clinical NLP</option>
               <option value="strategy">AI Strategy Consulting</option>
             </select>
           </div>
@@ -103,6 +104,52 @@
           <button type="submit" class="submit-btn">Send Message</button>
         </form>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- What to Expect -->
+  <section class="services-overview">
+    <div class="container">
+      <div class="section-label">What to Expect</div>
+      <h2>Our Engagement Process</h2>
+      <p class="subtitle" style="margin-top:12px;">From first conversation to production deployment — here's how we work with healthcare and financial organisations.</p>
+
+      <div class="process-layout" style="margin-top:32px;">
+        <div class="process-steps">
+          <div class="process-step">
+            <span class="step-number">1</span>
+            <div class="step-content">
+              <h4>Discovery Call (30 min)</h4>
+              <p>We start with a focused conversation to understand your use case, data landscape, regulatory requirements, and business objectives. Whether you're building clinical AI, fraud detection, or compliance infrastructure — we'll assess feasibility and outline a preliminary approach.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">2</span>
+            <div class="step-content">
+              <h4>Technical Assessment</h4>
+              <p>Our team evaluates your data readiness, compliance posture, and infrastructure. We provide a detailed scoping document covering model architecture, regulatory requirements (HIPAA, FCA, SOC 2), timeline, and investment — so there are no surprises.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="step-number">3</span>
+            <div class="step-content">
+              <h4>Proposal &amp; Kickoff</h4>
+              <p>We deliver a tailored proposal with clear deliverables, milestones, and compliance checkpoints. Once approved, we assign a dedicated team and begin the engagement — typically with a compliance-first prototype in the first 4 weeks.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-card">
+          <h3>Common Questions</h3>
+          <ul>
+            <li><span class="check">&#10003;</span> Do you work with NHS trusts? — Yes, we have experience deploying clinical AI across NHS trusts and private healthcare networks.</li>
+            <li><span class="check">&#10003;</span> What's the typical project timeline? — 4 weeks for clinical AI starter, 6–8 weeks for financial AI, ongoing for MLOps engagements.</li>
+            <li><span class="check">&#10003;</span> Can you deploy on-premise? — Yes, our containerised architecture supports on-premise, air-gapped, and hybrid cloud deployments.</li>
+            <li><span class="check">&#10003;</span> Do you handle regulatory documentation? — Yes, we provide full audit trails, compliance reports, and model documentation for regulatory inspections.</li>
+            <li><span class="check">&#10003;</span> What AI models do you work with? — We fine-tune Llama 3, Mistral, BioGPT, FinGPT, and domain-specific architectures using LoRA/QLoRA.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -131,10 +178,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="navbar-brand">
-            <span class="logo-icon">IQ</span>
+            <img src="Logo_intelliquest..png" alt="Intelliquest Logo" class="logo-icon">
             <span>Intelliquest</span>
           </a>
-          <p>Precision AI engineering for the enterprise. We build, fine-tune, and deploy production-ready machine learning systems that drive real business value.</p>
+          <p>Precision AI for regulated industries. We build, validate, and deploy HIPAA/FCA-compliant machine learning systems for healthcare diagnostics and financial risk management.</p>
           <div class="footer-socials">
             <a href="#" aria-label="LinkedIn">in</a>
             <a href="#" aria-label="Twitter">X</a>
@@ -143,10 +190,10 @@
         </div>
         <div class="footer-col">
           <h4>Services</h4>
-          <a href="services.html">Model Fine-Tuning</a>
-          <a href="services.html">RAG Implementation</a>
-          <a href="services.html">MLOps &amp; Deployment</a>
-          <a href="services.html">Model Evaluation</a>
+          <a href="services.html">Healthcare AI</a>
+          <a href="services.html">Financial AI</a>
+          <a href="services.html">Regulatory MLOps</a>
+          <a href="services.html">Compliance &amp; Governance</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
